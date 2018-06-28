@@ -9,7 +9,7 @@
 
 Name:		%{?scl_prefix}nodejs-is-fullwidth-code-point
 Version:	1.0.0
-Release:	2%{?dist}
+Release:	3%{?dist}
 Summary:	Check if given Unicode code point is fullwidth
 
 License:	MIT
@@ -63,6 +63,9 @@ cp -pr package.json index.js \
 %{nodejs_sitelib}/%{packagename}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.0.0-3
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Wed Sep 14 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.0.0-2
 - Built for RHSCL
 
